@@ -28,16 +28,16 @@ const MEMBERSHIP_FAQS = [
     a: "Instantly. As soon as your checkout completes, every course included in your chosen package is automatically unlocked in your Student Dashboard under My Courses.",
   },
   {
-    q: "Can I upgrade from a lower package (e.g., Starter) to a higher package later?",
-    a: "Yes. You can upgrade to Growth, Pro Business, or Executive All-Access at any time. All newly unlocked courses are immediately added to your dashboard while preserving your lesson progress and certificates.",
+    q: "Can I upgrade from a lower plan (e.g., Bronze) to Silver or Diamond later?",
+    a: "Yes. You can upgrade from Bronze to Silver or Diamond at any time. All newly unlocked courses are immediately added to your dashboard while preserving your lesson progress and certificates.",
   },
   {
-    q: "What is the difference between the 4 membership packages?",
-    a: "Starter unlocks 2 foundational courses, Growth unlocks 3 courses plus live Q&A classes, Pro Business unlocks 5 courses including E-Commerce and Executive Management, and Executive All-Access unlocks all 6 courses including Business Technology Architecture (Cloud, Security & AI).",
+    q: "What is the difference between the 3 membership plans?",
+    a: "Bronze (999 TK) unlocks 2 foundational courses, Silver (4,999 TK — Most Popular) unlocks 4 courses including Growth Marketing and Global E-Commerce plus live Q&A classes, and Diamond (99,999 TK) unlocks all 6 courses including Executive Management and Business Technology Architecture (Cloud, Security & AI) with VIP 1-on-1 advisory.",
   },
   {
     q: "Can I use promo codes during membership checkout?",
-    a: "Yes! During checkout you can apply active promotional codes such as GROWTH20 (20% off) or STARTUP50 ($50 off) before confirming your membership.",
+    a: "Yes! During checkout you can apply active promotional codes such as GROWTH20 (20% off) before confirming your membership.",
   },
 ];
 
@@ -66,7 +66,7 @@ export default function MembershipPage() {
             <div className="max-w-3xl mx-auto text-center space-y-5">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-[#2457D6] text-xs font-bold uppercase tracking-wider">
                 <Crown className="w-3.5 h-3.5 text-[#E9A23B]" />
-                <span>4 Structured Membership Packages</span>
+                <span>3 Structured Membership Plans</span>
               </div>
 
               <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-[#172033] tracking-tight leading-tight">
@@ -75,9 +75,9 @@ export default function MembershipPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-[#64748B] leading-relaxed">
-                Select one of our four tailored IEH Membership tiers. The moment you activate a
-                package, its included courses unlock automatically inside your dashboard so you can
-                start learning immediately.
+                Select one of our three tailored IEH Membership plans — Bronze, Silver, or Diamond.
+                The moment you activate a plan, its included courses unlock automatically inside
+                your dashboard so you can start learning immediately.
               </p>
 
               <div className="pt-2 flex flex-wrap items-center justify-center gap-5 text-xs font-semibold text-slate-600">
@@ -127,10 +127,10 @@ export default function MembershipPage() {
           </div>
         </section>
 
-        {/* 4 Membership Package Cards */}
+        {/* 3 Membership Package Cards */}
         <section className="py-16 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
               {membershipPackages.map((pkg) => {
                 const isCurrent = activeMembershipId === pkg.id;
                 const isLowerThanActive =
@@ -178,7 +178,7 @@ export default function MembershipPage() {
                                 : "bg-emerald-50 text-[#16A36A]"
                             }`}
                           >
-                            Save ${savings}
+                            Save {savings.toLocaleString("en-US")} TK
                           </span>
                         )}
                       </div>
@@ -209,13 +209,14 @@ export default function MembershipPage() {
                           pkg.bestValue ? "border-slate-700" : "border-slate-100"
                         }`}
                       >
-                        <div className="flex items-baseline gap-2">
+                        <div className="flex items-baseline gap-2.5 flex-wrap">
                           <span
-                            className={`font-heading font-extrabold text-4xl ${
+                            className={`font-heading font-extrabold text-3xl sm:text-4xl ${
                               pkg.bestValue ? "text-white" : "text-[#172033]"
                             }`}
                           >
-                            ${pkg.price}
+                            {pkg.price.toLocaleString("en-US")}{" "}
+                            <span className="text-lg font-bold">TK</span>
                           </span>
                           {pkg.originalPrice && (
                             <span
@@ -223,7 +224,7 @@ export default function MembershipPage() {
                                 pkg.bestValue ? "text-slate-400" : "text-slate-400"
                               }`}
                             >
-                              ${pkg.originalPrice}
+                              {pkg.originalPrice.toLocaleString("en-US")} TK
                             </span>
                           )}
                         </div>
@@ -354,7 +355,7 @@ export default function MembershipPage() {
                 Which Courses Unlock in Each Package?
               </h2>
               <p className="text-sm text-[#64748B]">
-                Compare exact course access across all four IEH Membership tiers before enrolling.
+                Compare exact course access across all three IEH Membership plans before enrolling.
               </p>
             </div>
 
@@ -370,7 +371,7 @@ export default function MembershipPage() {
                             {pkg.name}
                           </div>
                           <div className="text-xs font-bold text-[#2457D6] mt-0.5">
-                            ${pkg.price}
+                            {pkg.price.toLocaleString("en-US")} TK
                           </div>
                         </th>
                       ))}

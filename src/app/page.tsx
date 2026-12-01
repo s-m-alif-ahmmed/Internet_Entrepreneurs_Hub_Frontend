@@ -52,7 +52,7 @@ export default function HomePage() {
       role: "CEO, Zenith Commerce Ltd.",
       avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80",
       content:
-        "The operational guidance from Md. Roman Alom was pivotal during our European expansion. Having seasoned advisors challenge our assumptions saved us months of costly trial and error.",
+        "The operational guidance from Md. Roman Alam was pivotal during our European expansion. Having seasoned advisors challenge our assumptions saved us months of costly trial and error.",
     },
   ];
 
@@ -609,14 +609,14 @@ export default function HomePage() {
                     <div className="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden mx-auto border-4 border-white shadow-lg">
                       <Image
                         src="/photo-2.jpeg"
-                        alt="Md. Roman Alom — Founder & CEO"
+                        alt="Md. Roman Alam — Founder & CEO"
                         fill
                         className="object-cover"
                       />
                     </div>
                     <div>
                         <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-[#172033]">
-                          Md. Roman Alom
+                          Md. Roman Alam
                         </h3>
                         <p className="text-sm font-bold text-[#2457D6] mt-0.5">Founder & CEO</p>
                     </div>

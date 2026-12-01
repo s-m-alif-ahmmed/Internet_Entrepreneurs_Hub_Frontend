@@ -6,7 +6,6 @@ import { useRouter } from "next/navigation";
 import { useApp } from "@/lib/store";
 import { UserRole } from "@/types";
 import {
-  Lock,
   Mail,
   ArrowRight,
   ShieldCheck,
@@ -14,6 +13,7 @@ import {
   AlertCircle,
   Sparkles,
 } from "lucide-react";
+import { PasswordInput } from "@/components/ui/PasswordInput";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -123,17 +123,12 @@ export default function LoginPage() {
                   Forgot Password?
                 </Link>
               </div>
-              <div className="relative">
-                <Lock className="w-4 h-4 absolute left-3.5 top-3.5 text-slate-400" />
-                <input
-                  type="password"
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                  required
-                  placeholder="••••••••"
-                  className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#2457D6]"
-                />
-              </div>
+              <PasswordInput
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                required
+                autoComplete="current-password"
+              />
             </div>
 
             <div className="flex items-center justify-between pt-1">

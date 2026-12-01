@@ -60,7 +60,11 @@ export default function StudentOrdersPage() {
                         {ord.itemTitle}
                       </td>
                       <td className="p-4 text-slate-500">{ord.createdAt}</td>
-                      <td className="p-4 font-bold text-[#172033]">${ord.finalAmount}</td>
+                      <td className="p-4 font-bold text-[#172033]">
+                        {ord.itemType === "membership"
+                          ? `${ord.finalAmount.toLocaleString("en-US")} TK`
+                          : `$${ord.finalAmount}`}
+                      </td>
                       <td className="p-4 text-slate-500">{ord.paymentMethod}</td>
                       <td className="p-4">
                         <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-[#16A36A] font-bold text-[10px] uppercase">

@@ -109,7 +109,7 @@ export default function BlogsPage() {
 
               <p className="text-base sm:text-lg text-[#64748B] leading-relaxed">
                 Deep-dive frameworks on startup strategy, unit economics, digital operations,
-                e-commerce scaling, and growth marketing written by IEH founders and senior advisors.
+                e-commerce scaling, and growth marketing written by Md Roman Alam, Founder &amp; CEO of IEH.
               </p>
 
               {/* Search Bar */}

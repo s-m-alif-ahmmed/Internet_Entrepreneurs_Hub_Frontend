@@ -4,6 +4,7 @@ import "./globals.css";
 import { AppProvider } from "@/lib/store";
 import { NotificationToast } from "@/components/ui/NotificationToast";
 import { CheckoutModal } from "@/components/checkout/CheckoutModal";
+import { WhatsAppFloatButton } from "@/components/ui/WhatsAppFloatButton";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -37,7 +38,7 @@ const inter = Inter({
       "growth strategy",
     ],
     authors: [
-      { name: "Md. Roman Alom", url: "https://hub.example.com" },
+      { name: "Md. Roman Alam", url: "https://hub.example.com" },
       { name: "S M Alif Ahmmed", url: "https://hub.example.com" },
     ],
     openGraph: {
@@ -61,12 +62,16 @@ const inter = Inter({
     children: React.ReactNode;
   }) {
     return(
-  <html lang="en" className={`${inter.variable} ${plusJakarta.variable} h-full antialiased`}>
-    <body className="min-h-full flex flex-col bg-white text-[#172033] font-sans antialiased">
+  <html lang="en" suppressHydrationWarning className={`${inter.variable} ${plusJakarta.variable} h-full antialiased`}>
+    <body
+      suppressHydrationWarning
+      className="min-h-full flex flex-col bg-white text-[#172033] font-sans antialiased"
+    >
       <AppProvider>
         {children}
         <NotificationToast />
         <CheckoutModal />
+        <WhatsAppFloatButton />
       </AppProvider>
     </body>
   </html>

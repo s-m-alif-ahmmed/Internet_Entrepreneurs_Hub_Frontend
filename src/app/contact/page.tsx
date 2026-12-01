@@ -151,12 +151,12 @@ export default function ContactPage() {
                           <div className="flex items-center justify-between py-1 border-b border-slate-200/80">
                             <span className="text-[#64748B]">WhatsApp Line:</span>
                             <a
-                              href="https://wa.me/8801700987654"
+                              href="https://wa.me/8801727491402"
                               target="_blank"
                               rel="noopener noreferrer"
                               className="font-semibold text-[#16A36A] hover:underline transition-colors"
                             >
-                              +880 1700-987654
+                              +880 1727-491402
                             </a>
                           </div>
                           <div className="flex items-center justify-between py-1">

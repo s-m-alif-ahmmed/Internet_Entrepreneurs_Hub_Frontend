@@ -17,7 +17,7 @@ The Internet Entrepreneurs Hub (IEH) business consultancy and online learning pl
 ### Public Website (Routes 1–16) — 100% Complete
 
 - [x] **Route 1 (`/`):** Strategic homepage showcasing Division 1 (Business Consultancy), Division 2 (IEH Academy), Hero with metrics, founders spotlight, interactive services grid, course catalog, live classes showcase, and testimonials.
-- [x] **Route 2 (`/about`):** Detailed company vision, dual-division mission, and executive leadership bios for **Md. Roman Alom (Founder & CEO)** and **S M Alif Ahmmed (Co-Founder & CTO)**.
+- [x] **Route 2 (`/about`):** Detailed company vision, dual-division mission, and executive leadership bios for **Md. Roman Alam (Founder & CEO)** and **S M Alif Ahmmed (Co-Founder & CTO)**.
 - [x] **Route 3 (`/services`):** Full advisory services explorer with search, category filtering, starting price indicators, and direct consultation CTAs.
 - [x] **Route 4 (`/services/[slug]`):** Comprehensive dynamic service detail view with strategic benefits, 4-step delivery methodology, deliverable breakdowns, and FAQ accordions.
 - [x] **Route 5 (`/consultation`):** Multi-step enterprise consultation booking system with dynamic service prefill via query params, date/time slot pickers, budget ranges, and mock reference generation (`IEH-CON-XXXXXX`).
@@ -34,7 +34,7 @@ The Internet Entrepreneurs Hub (IEH) business consultancy and online learning pl
 - [x] **Route 16 (`/cookie-policy`):** Granular cookie disclosure and consent management guide.
 - [x] **Blog Listing (`/blogs`):** Editorial blog directory with featured article spotlight, live search, category filters, sorting, and newsletter signup.
 - [x] **Blog Details (`/blogs/[slug]`):** Dynamic article reader with breadcrumbs, key takeaways, sticky Table of Contents, bookmark/share controls, author bio, interactive comments, and related articles.
-- [x] **Membership Packages (`/membership`):** 4 tiered membership plans (`Starter`, `Growth`, `Pro Business`, `Executive All-Access`) with comparison matrix, promo-enabled checkout, and automatic course unlocking inside the Student Dashboard (`/student/dashboard`, `/student/my-courses`, `/student/course/[id]`).
+- [x] **Membership Packages (`/membership`):** 3 tiered membership plans (`Bronze` 999 TK, `Silver` 4,999 TK Most Popular, `Diamond` 99,999 TK) with comparison matrix, promo-enabled checkout, and automatic course unlocking inside the Student Dashboard (`/student/dashboard`, `/student/my-courses`, `/student/course/[id]`).
 
 ### Authentication & Account Access (Routes 17–21) — 100% Complete
 

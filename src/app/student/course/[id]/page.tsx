@@ -82,7 +82,7 @@ export default function StudentCourseLearningPage({
                   <p className="text-sm text-[#64748B] leading-relaxed">
                     Activate the{" "}
                     <strong className="text-[#172033]">
-                      {requiredPkg ? `${requiredPkg.name} ($${requiredPkg.price})` : "eligible"}
+                      {requiredPkg ? `${requiredPkg.name} (${requiredPkg.price.toLocaleString("en-US")} TK)` : "eligible"}
                     </strong>{" "}
                     membership package to unlock <strong className="text-[#172033]">{course.title}</strong>{" "}
                     and all its video lessons immediately in your dashboard.
@@ -96,14 +96,14 @@ export default function StudentCourseLearningPage({
                       className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#2457D6] text-white text-xs font-bold hover:bg-[#193F9B] transition-colors cursor-pointer"
                     >
                       <Crown className="w-4 h-4 text-[#E9A23B]" />
-                      <span>Unlock with {requiredPkg.name} (${requiredPkg.price})</span>
+                      <span>Unlock with {requiredPkg.name} ({requiredPkg.price.toLocaleString("en-US")} TK)</span>
                     </button>
                   )}
                   <Link
                     href="/membership"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white border border-slate-200 text-slate-700 text-xs font-bold hover:bg-slate-50 transition-colors"
                   >
-                    Compare All 4 Packages
+                    Compare All 3 Plans
                   </Link>
                 </div>
               </div>

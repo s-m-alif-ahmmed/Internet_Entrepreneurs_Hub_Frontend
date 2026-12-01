@@ -50,7 +50,7 @@ export default function AdminReviewsPage() {
           id: "rev-2",
           studentName: "Farhana Yasmin",
           rating: 5,
-          comment: "Roman Alom's framework on early stage sales is unmatched in practical utility.",
+          comment: "Roman Alam's framework on early stage sales is unmatched in practical utility.",
           date: "2026-02-18",
           status: "approved",
           courseTitle: "Full-Stack Startup Scaling: 0 to $1M ARR",

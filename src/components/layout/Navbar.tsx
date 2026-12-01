@@ -17,7 +17,7 @@ import Image from "next/image";
 
 export function Navbar() {
   const pathname = usePathname();
-  const { currentUser, logout, loginAs } = useApp();
+  const { currentUser, logout } = useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [userDropdownOpen, setUserDropdownOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -134,30 +134,6 @@ export function Navbar() {
                         <LayoutDashboard className="w-4 h-4 text-[#2457D6] shrink-0" />
                         <span>{currentUser.role.toUpperCase()} Dashboard</span>
                       </Link>
-                    </div>
-
-                    {/* Role quick switcher for testing */}
-                    <div className="px-4 py-2 border-t border-slate-100 bg-slate-50/70">
-                      <p className="text-[10px] uppercase font-bold text-slate-400 mb-1.5 whitespace-nowrap">
-                        Switch Demo Role:
-                      </p>
-                      <div className="grid grid-cols-2 gap-1 text-[11px]">
-                        {(["student", "admin"] as const).map((r) => (
-                          <button
-                            key={r}
-                            onClick={() => {
-                              loginAs(r);
-                              setUserDropdownOpen(false);
-                            }}
-                            className={`px-2 py-1 rounded text-left font-medium capitalize whitespace-nowrap ${currentUser.role === r
-                              ? "bg-[#2457D6] text-white"
-                              : "text-slate-600 hover:bg-white hover:text-slate-900"
-                              }`}
-                          >
-                            {r}
-                          </button>
-                        ))}
-                      </div>
                     </div>
 
                     <div className="pt-1 border-t border-slate-100">

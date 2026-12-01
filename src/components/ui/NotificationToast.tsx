@@ -12,7 +12,7 @@ export function NotificationToast() {
   return (
     <aside
       aria-label="Notification alert"
-      className="fixed bottom-6 right-6 z-50 flex items-center gap-3 bg-[#132238] text-white px-5 py-3.5 rounded-xl shadow-2xl border border-slate-700 animate-in fade-in slide-in-from-bottom-5 duration-300 max-w-md"
+      className="fixed bottom-24 right-6 z-50 flex items-center gap-3 bg-[#132238] text-white px-5 py-3.5 rounded-xl shadow-2xl border border-slate-700 animate-in fade-in slide-in-from-bottom-5 duration-300 max-w-md"
     >
       <CheckCircle2 className="w-5 h-5 text-[#16A36A] shrink-0" />
       <p className="text-sm font-medium flex-1 text-slate-100">{notification}</p>

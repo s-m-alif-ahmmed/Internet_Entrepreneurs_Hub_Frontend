@@ -51,7 +51,7 @@ export default function TermsPage() {
               <section className="space-y-2">
                 <h2 className="font-heading font-bold text-lg text-[#172033]">2. Business Consulting Services</h2>
                 <p>
-                  All business consultancy engagements, strategic advice, and diagnostic reports provided by IEH and its advisors (including founders Md. Roman Alom and S M Alif Ahmmed) are intended for educational and strategic guidance purposes only. The implementation of recommendations and ultimate commercial decisions remain the sole responsibility of the client company.
+                  All business consultancy engagements, strategic advice, and diagnostic reports provided by IEH and its advisors (including founders Md. Roman Alam and S M Alif Ahmmed) are intended for educational and strategic guidance purposes only. The implementation of recommendations and ultimate commercial decisions remain the sole responsibility of the client company.
                 </p>
               </section>
 

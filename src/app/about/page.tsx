@@ -156,13 +156,13 @@ export default function AboutPage() {
                     <div className="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden mx-auto border-4 border-slate-100 shadow-lg">
                       <Image
                         src="/photo-2.jpeg"
-                        alt="Md. Roman Alom"
+                        alt="Md. Roman Alam"
                         fill
                         className="object-cover"
                       />
                     </div>
                     <div>
-                      <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-[#172033]">Md. Roman Alom</h3>
+                      <h3 className="font-heading font-extrabold text-xl sm:text-2xl text-[#172033]">Md. Roman Alam</h3>
                       <p className="text-sm font-bold text-[#2457D6] mt-0.5">Founder & CEO</p>
                     </div>
                     <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed">

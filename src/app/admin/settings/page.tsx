@@ -26,7 +26,7 @@ export default function AdminSettingsPage() {
   const [supportEmail, setSupportEmail] = useState("support@hub.example.com");
 
   // Company state
-  const [founderName, setFounderName] = useState("Md. Roman Alom");
+  const [founderName, setFounderName] = useState("Md. Roman Alam");
   const [founderTitle, setFounderTitle] = useState("Founder & CEO");
   const [ctoName, setCtoName] = useState("S M Alif Ahmmed");
   const [ctoTitle, setCtoTitle] = useState("Co-Founder & CTO");

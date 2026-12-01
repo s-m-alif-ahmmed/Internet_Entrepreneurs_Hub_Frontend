@@ -18,11 +18,11 @@ import {
 export const INITIAL_USERS: User[] = [
   {
     id: "usr-admin",
-    name: "Md. Roman Alom",
+    name: "Md. Roman Alam",
     email: "admin@ieh.com",
     role: "admin",
     title: "Founder & CEO",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    avatar: "/photo-2.jpeg",
     bio: "Founder & CEO of Internet Entrepreneurs Hub. Serial entrepreneur and strategic business consultant.",
     status: "active",
     createdAt: "2025-01-10",
@@ -851,7 +851,7 @@ export const INITIAL_CONSULTATIONS: ConsultationRequest[] = [
     message: "Launching an enterprise B2B content platform. Need assistance reviewing our pricing tiers and early customer contract structures.",
     status: "under_review",
     paymentStatus: "Pending",
-    assignedConsultant: "Md. Roman Alom",
+    assignedConsultant: "Md. Roman Alam",
     adminNotes: "Initial review pending consultant availability.",
     createdAt: "2026-11-14",
   },
@@ -995,7 +995,7 @@ export const INITIAL_FAQS: FAQItem[] = [
     id: "faq-2",
     category: "General Information",
     question: "Who founded Internet Entrepreneurs Hub?",
-    answer: "IEH was founded by Md. Roman Alom (Founder & CEO) and S M Alif Ahmmed (Co-Founder & CTO).",
+    answer: "IEH was founded by Md. Roman Alam (Founder & CEO) and S M Alif Ahmmed (Co-Founder & CTO).",
   },
   {
     id: "faq-3",
@@ -1073,12 +1073,11 @@ export const INITIAL_BLOGS: BlogPost[] = [
     excerpt:
       "Growth-at-all-costs is over. Learn how disciplined founders architect healthy CAC-to-LTV ratios, shorten payback periods, and protect cash runway while scaling predictably.",
     category: "Business Strategy",
-    authorName: "Md. Roman Alom",
+    authorName: "Md Roman Alam",
     authorRole: "Founder & CEO, IEH",
     authorBio:
       "Serial entrepreneur and strategic business consultant helping early- and growth-stage ventures build repeatable revenue engines and operational clarity.",
-    authorAvatar:
-      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    authorAvatar: "/photo-2.jpeg",
     coverImage:
       "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
     publishedAt: "2026-11-12",
@@ -1132,12 +1131,11 @@ export const INITIAL_BLOGS: BlogPost[] = [
     excerpt:
       "A practical technology blueprint for founders and CTOs: how to eliminate SaaS sprawl, connect core workflows, and deploy AI assistants that deliver measurable ROI.",
     category: "Technology & AI",
-    authorName: "S M Alif Ahmmed",
-    authorRole: "Co-Founder & CTO, IEH",
+    authorName: "Md Roman Alam",
+    authorRole: "Founder & CEO, IEH",
     authorBio:
-      "Technology strategist, software architect, and digital transformation advisor guiding modern businesses from fragmented spreadsheets to unified cloud systems.",
-    authorAvatar:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+      "Serial entrepreneur and strategic business consultant helping early- and growth-stage ventures build repeatable revenue engines and operational clarity.",
+    authorAvatar: "/photo-2.jpeg",
     coverImage:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
     publishedAt: "2026-11-08",
@@ -1188,12 +1186,11 @@ export const INITIAL_BLOGS: BlogPost[] = [
     excerpt:
       "Stop publishing generic blog posts that attract zero buyers. Discover how category-defining thought leadership and structured conversion funnels generate qualified leads every week.",
     category: "Digital Marketing",
-    authorName: "Elena Rostova",
-    authorRole: "Growth Marketing Director",
+    authorName: "Md Roman Alam",
+    authorRole: "Founder & CEO, IEH",
     authorBio:
-      "Former VP of Growth specializing in organic demand capture, performance advertising, and full-funnel conversion optimization.",
-    authorAvatar:
-      "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80",
+      "Serial entrepreneur and strategic business consultant helping early- and growth-stage ventures build repeatable revenue engines and operational clarity.",
+    authorAvatar: "/photo-2.jpeg",
     coverImage:
       "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
     publishedAt: "2026-11-02",
@@ -1234,12 +1231,11 @@ export const INITIAL_BLOGS: BlogPost[] = [
     excerpt:
       "Expanding an online brand into international markets unlocks massive demand—if you master landed-cost modeling, localized fulfillment, and repeat-purchase retention.",
     category: "E-commerce",
-    authorName: "Tariq Al-Mansoor",
-    authorRole: "E-Commerce Systems Architect",
+    authorName: "Md Roman Alam",
+    authorRole: "Founder & CEO, IEH",
     authorBio:
-      "Built automated fulfillment, multi-currency storefronts, and retention systems for high-volume direct-to-consumer and marketplace retailers.",
-    authorAvatar:
-      "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80",
+      "Serial entrepreneur and strategic business consultant helping early- and growth-stage ventures build repeatable revenue engines and operational clarity.",
+    authorAvatar: "/photo-2.jpeg",
     coverImage:
       "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=80",
     publishedAt: "2026-10-25",
@@ -1281,12 +1277,11 @@ export const INITIAL_BLOGS: BlogPost[] = [
     excerpt:
       "Transitioning out of trading hours for dollars requires productized offers, documented SOPs, and reliable client delivery systems. Here is how to make the leap cleanly.",
     category: "Entrepreneurship",
-    authorName: "Dr. Marcus Vance",
-    authorRole: "Senior Business Strategist & Author",
+    authorName: "Md Roman Alam",
+    authorRole: "Founder & CEO, IEH",
     authorBio:
-      "Author, educator, and corporate consultant with 15+ years advising founders on operating models, capitalization, and service-business scaling.",
-    authorAvatar:
-      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80",
+      "Serial entrepreneur and strategic business consultant helping early- and growth-stage ventures build repeatable revenue engines and operational clarity.",
+    authorAvatar: "/photo-2.jpeg",
     coverImage:
       "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
     publishedAt: "2026-10-18",
@@ -1324,12 +1319,11 @@ export const INITIAL_BLOGS: BlogPost[] = [
     excerpt:
       "Beyond a polished pitch deck, institutional investors and enterprise partners scrutinize governance, financial hygiene, and repeatable growth systems. Prepare with this checklist.",
     category: "Growth & Scaling",
-    authorName: "Md. Roman Alom",
+    authorName: "Md Roman Alam",
     authorRole: "Founder & CEO, IEH",
     authorBio:
       "Serial entrepreneur and strategic business consultant helping early- and growth-stage ventures build repeatable revenue engines and operational clarity.",
-    authorAvatar:
-      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    authorAvatar: "/photo-2.jpeg",
     coverImage:
       "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80",
     publishedAt: "2026-10-10",
@@ -1368,89 +1362,66 @@ export const INITIAL_BLOGS: BlogPost[] = [
 
 export const INITIAL_MEMBERSHIP_PACKAGES: MembershipPackage[] = [
   {
-    id: "pkg-starter",
-    slug: "starter-membership",
-    name: "Starter",
-    badge: "Foundations",
-    tagline: "Essential launchpad for aspiring founders & solo builders",
+    id: "pkg-bronze",
+    slug: "bronze-membership",
+    name: "Bronze",
+    badge: "Starter",
+    tagline: "Personal branding, niche clarity, AI content & online business foundations",
     description:
-      "Unlock core entrepreneurship and high-ticket freelancing tracks to validate your idea and sign your first paying clients.",
-    price: 99,
-    originalPrice: 149,
-    billingCycle: "One-time annual pass",
+      "Build your personal brand, clarify your niche, master AI content strategy, and launch with the Online Business Formula plus a monthly live class.",
+    price: 999,
+    originalPrice: 1499,
+    billingCycle: "One-time",
     tierOrder: 1,
     unlockedCourseIds: ["crs-1", "crs-5"],
     features: [
-      "Unlocks 2 Core Academy Courses",
-      "Lifetime access to course downloads & templates",
-      "Verified completion certificates",
-      "Access to IEH Student Dashboard & progress tracker",
-      "Standard email & support ticket assistance",
+      "Personal Branding Launchpad",
+      "Niche Clarity Blueprint",
+      "AI Content Strategy",
+      "Online Business Formula",
+      "Monthly 1 Live Class",
     ],
   },
   {
-    id: "pkg-growth",
-    slug: "growth-membership",
-    name: "Growth",
+    id: "pkg-silver",
+    slug: "silver-membership",
+    name: "Silver",
     badge: "Most Popular",
-    tagline: "Built for operators scaling marketing & customer acquisition",
+    tagline: "Sales funnels, budget blueprints, media buying & weekly live classes",
     description:
-      "Everything in Starter plus full performance growth marketing frameworks, ad funnels, and live instructor Q&A sessions.",
-    price: 199,
-    originalPrice: 299,
-    billingCycle: "One-time annual pass",
+      "Scale customer acquisition and revenue with Sales Funnel Building, Budget Blueprint, Media Buying, Curriculum Design, and weekly live classes.",
+    price: 4999,
+    originalPrice: 6999,
+    billingCycle: "One-time",
     tierOrder: 2,
     popular: true,
-    unlockedCourseIds: ["crs-1", "crs-2", "crs-5"],
+    unlockedCourseIds: ["crs-1", "crs-2", "crs-3", "crs-5"],
     features: [
-      "Unlocks 3 High-Impact Academy Courses",
-      "Full access to YouTube & Facebook Live Q&A classes",
-      "Paid acquisition & CRO swipe files included",
-      "Verified completion certificates for all 3 tracks",
-      "Priority ticket response from IEH support team",
+      "Sales Funnel Building",
+      "Budget Blueprint",
+      "Media Buying",
+      "Weekly Live Classes",
+      "Curriculum Design",
     ],
   },
   {
-    id: "pkg-pro",
-    slug: "pro-business-membership",
-    name: "Pro Business",
-    badge: "Scaling Teams",
-    tagline: "Complete e-commerce & executive management mastery",
+    id: "pkg-diamond",
+    slug: "diamond-membership",
+    name: "Diamond",
+    badge: "All-Access VIP",
+    tagline: "Quarterly retreats, direct time with Roman & Done-With-You execution",
     description:
-      "Unlock 5 comprehensive programs spanning startup foundations, growth marketing, cross-border e-commerce, and executive leadership.",
-    price: 349,
-    originalPrice: 499,
-    billingCycle: "One-time annual pass",
+      "Our highest executive tier featuring Quarterly Retreats, direct advisory time with Md Roman Alam, Done-With-You implementation, and full library access.",
+    price: 99999,
+    originalPrice: 129999,
+    billingCycle: "Per year",
     tierOrder: 3,
-    unlockedCourseIds: ["crs-1", "crs-2", "crs-3", "crs-4", "crs-5"],
-    features: [
-      "Unlocks 5 Comprehensive Academy Courses",
-      "Global E-Commerce & Executive Management tracks",
-      "Live classes + full recorded workshop archive",
-      "Quarterly group strategy review session",
-      "Priority support & verified completion certificates",
-    ],
-  },
-  {
-    id: "pkg-executive",
-    slug: "executive-all-access",
-    name: "Executive All-Access",
-    badge: "Best Value",
-    tagline: "Every IEH course plus cloud, security & AI leadership",
-    description:
-      "Unrestricted access to the entire IEH Academy library—all 6 courses including Business Technology Architecture—plus VIP executive perks.",
-    price: 499,
-    originalPrice: 799,
-    billingCycle: "One-time lifetime pass",
-    tierOrder: 4,
     bestValue: true,
     unlockedCourseIds: ["crs-1", "crs-2", "crs-3", "crs-4", "crs-5", "crs-6"],
     features: [
-      "Unlocks ALL 6 Academy Courses immediately",
-      "Includes Business Technology Architecture (Cloud & AI)",
-      "Complimentary 1-on-1 executive onboarding call",
-      "VIP access to all live classes & future course drops",
-      "Dedicated advisory support & verified certificates",
+      "Quarterly Retreats",
+      "Direct Time with Roman",
+      "Done With You",
     ],
   },
 ];

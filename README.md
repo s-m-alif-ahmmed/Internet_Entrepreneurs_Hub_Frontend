@@ -7,7 +7,7 @@ The platform operates across two integrated divisions:
 - **Division 2 — IEH Academy:** Structured online courses with interactive lesson completion tracking, live broadcast classes (YouTube Live & Facebook Live), verified certificates, and promotional checkout flows.
 
 **Executive Leadership:**
-- **Md. Roman Alom** — Founder & CEO
+- **Md. Roman Alam** — Founder & CEO
 - **S M Alif Ahmmed** — Co-Founder & CTO
 
 ---
@@ -175,7 +175,7 @@ You can switch between roles instantly on `/login` or from the header dropdown:
 
 | Role | Name | Email | Workspace |
 | :--- | :--- | :--- | :--- |
-| **Admin (Founder & CEO)** | Md. Roman Alom | `admin@ieh.com` | `/admin/dashboard` |
+| **Admin (Founder & CEO)** | Md. Roman Alam | `admin@ieh.com` | `/admin/dashboard` |
 | **Admin (Co-Founder & CTO)** | S M Alif Ahmmed | `cto@ieh.com` | `/admin/dashboard` |
 | **Student** | Sarah Jenkins | `student@ieh.com` | `/student/dashboard` |
 | **Client** | David Miller | `client@ieh.com` | `/client/dashboard` |

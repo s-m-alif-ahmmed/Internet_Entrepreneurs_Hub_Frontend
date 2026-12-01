@@ -5,7 +5,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useApp } from "@/lib/store";
 import {
-  Lock,
   Mail,
   User,
   Phone,
@@ -14,6 +13,7 @@ import {
   ShieldCheck,
   ArrowRight,
 } from "lucide-react";
+import { PasswordInput } from "@/components/ui/PasswordInput";
 
 export default function RegisterPage() {
   const router = useRouter();
@@ -148,47 +148,34 @@ export default function RegisterPage() {
               </div>
             </div>
 
-            {/* Passwords */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div>
-                <label className="block text-xs font-bold text-[#172033] mb-1.5">
-                  Password <span className="text-red-500">*</span>
-                </label>
-                <div className="relative">
-                  <Lock className="w-4 h-4 absolute left-3.5 top-3.5 text-slate-400" />
-                  <input
-                    type="password"
-                    value={formData.password}
-                    onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-                    placeholder="••••••••"
-                    className={`w-full pl-10 pr-3 py-2.5 rounded-xl border text-xs focus:outline-none focus:ring-2 focus:ring-[#2457D6] ${
-                      errors.password ? "border-red-400" : "border-slate-300"
-                    }`}
-                  />
-                </div>
-                {errors.password && <p className="text-xs text-red-500 mt-1">{errors.password}</p>}
-              </div>
+            {/* Password (Row 1) */}
+            <div>
+              <label className="block text-xs font-bold text-[#172033] mb-1.5">
+                Password <span className="text-red-500">*</span>
+              </label>
+              <PasswordInput
+                value={formData.password}
+                onChange={(e) => setFormData({ ...formData, password: e.target.value })}
+                hasError={Boolean(errors.password)}
+                autoComplete="new-password"
+              />
+              {errors.password && <p className="text-xs text-red-500 mt-1">{errors.password}</p>}
+            </div>
 
-              <div>
-                <label className="block text-xs font-bold text-[#172033] mb-1.5">
-                  Confirm Password <span className="text-red-500">*</span>
-                </label>
-                <div className="relative">
-                  <Lock className="w-4 h-4 absolute left-3.5 top-3.5 text-slate-400" />
-                  <input
-                    type="password"
-                    value={formData.confirmPassword}
-                    onChange={(e) => setFormData({ ...formData, confirmPassword: e.target.value })}
-                    placeholder="••••••••"
-                    className={`w-full pl-10 pr-3 py-2.5 rounded-xl border text-xs focus:outline-none focus:ring-2 focus:ring-[#2457D6] ${
-                      errors.confirmPassword ? "border-red-400" : "border-slate-300"
-                    }`}
-                  />
-                </div>
-                {errors.confirmPassword && (
-                  <p className="text-xs text-red-500 mt-1">{errors.confirmPassword}</p>
-                )}
-              </div>
+            {/* Confirm Password (Row 2) */}
+            <div>
+              <label className="block text-xs font-bold text-[#172033] mb-1.5">
+                Confirm Password <span className="text-red-500">*</span>
+              </label>
+              <PasswordInput
+                value={formData.confirmPassword}
+                onChange={(e) => setFormData({ ...formData, confirmPassword: e.target.value })}
+                hasError={Boolean(errors.confirmPassword)}
+                autoComplete="new-password"
+              />
+              {errors.confirmPassword && (
+                <p className="text-xs text-red-500 mt-1">{errors.confirmPassword}</p>
+              )}
             </div>
 
             {/* Terms checkbox */}

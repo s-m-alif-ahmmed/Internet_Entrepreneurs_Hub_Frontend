@@ -25,7 +25,7 @@ export default function AdminLiveClassesPage() {
   // New live class fields
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
-  const [instructorName, setInstructorName] = useState("Md. Roman Alom");
+  const [instructorName, setInstructorName] = useState("Md. Roman Alam");
   const [platform, setPlatform] = useState<StreamingPlatform>("YouTube");
   const [date, setDate] = useState("2026-11-25");
   const [startTime, setStartTime] = useState("7:00 PM EST");
@@ -198,7 +198,7 @@ export default function AdminLiveClassesPage() {
                       onChange={(e) => setInstructorName(e.target.value)}
                       className="w-full px-3.5 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:outline-none focus:border-[#2457D6]"
                     >
-                      <option value="Md. Roman Alom">Md. Roman Alom (Founder & CEO)</option>
+                      <option value="Md. Roman Alam">Md. Roman Alam (Founder & CEO)</option>
                       <option value="S M Alif Ahmmed">S M Alif Ahmmed (Co-Founder & CTO)</option>
                       <option value="Dr. Marcus Vance">Dr. Marcus Vance (Faculty)</option>
                     </select>

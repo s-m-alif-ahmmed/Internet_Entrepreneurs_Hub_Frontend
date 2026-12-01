@@ -76,10 +76,10 @@ export default function StudentMyCoursesPage() {
               </div>
               <p className="text-xs text-[#64748B] mt-1">
                 {activePackage
-                  ? activePackage.tierOrder === 4
-                    ? "You have full Executive All-Access to every course in IEH Academy."
-                    : "Upgrade your membership package anytime to immediately unlock the remaining locked courses below."
-                  : "Purchase one of our 4 membership packages to automatically unlock curated Academy courses in your dashboard."}
+                  ? activePackage.tierOrder === 3
+                    ? "You have full Diamond All-Access to every course in IEH Academy."
+                    : "Upgrade your membership plan anytime to immediately unlock the remaining locked courses below."
+                  : "Purchase one of our 3 membership plans (Bronze, Silver, or Diamond) to automatically unlock curated Academy courses in your dashboard."}
               </p>
             </div>
           </div>
@@ -89,7 +89,7 @@ export default function StudentMyCoursesPage() {
             className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#2457D6] text-white text-xs font-bold hover:bg-[#193F9B] transition-colors whitespace-nowrap shrink-0"
           >
             <Sparkles className="w-3.5 h-3.5 text-[#E9A23B]" />
-            <span>{activePackage ? "Upgrade Membership" : "View 4 Membership Plans"}</span>
+            <span>{activePackage ? "Upgrade Membership" : "View 3 Membership Plans"}</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -111,7 +111,7 @@ export default function StudentMyCoursesPage() {
             href="/membership"
             className="px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 text-xs font-bold hover:bg-slate-50 transition-colors"
           >
-            Compare All 4 Packages
+            Compare All 3 Plans
           </Link>
         </div>
 
@@ -289,7 +289,7 @@ export default function StudentMyCoursesPage() {
                             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#132238] text-white text-xs font-bold hover:bg-[#2457D6] transition-colors cursor-pointer"
                           >
                             <Crown className="w-3.5 h-3.5 text-[#E9A23B]" />
-                            <span>Unlock ({requiredPkg.name} — ${requiredPkg.price})</span>
+                            <span>Unlock ({requiredPkg.name} — {requiredPkg.price.toLocaleString("en-US")} TK)</span>
                           </button>
                         ) : (
                           <Link
