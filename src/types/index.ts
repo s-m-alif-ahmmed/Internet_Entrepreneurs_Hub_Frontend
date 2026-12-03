@@ -286,6 +286,7 @@ export interface MembershipPackage {
   tagline: string;
   description: string;
   price: number;
+  priceNote?: string;
   originalPrice?: number;
   billingCycle: string;
   tierOrder: number;

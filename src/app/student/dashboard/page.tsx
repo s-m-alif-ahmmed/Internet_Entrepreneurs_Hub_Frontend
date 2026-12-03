@@ -76,7 +76,7 @@ export default function StudentDashboardPage() {
             href="/membership"
             className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#E9A23B] text-[#132238] text-xs font-extrabold hover:bg-amber-400 transition-colors whitespace-nowrap shrink-0"
           >
-            <span>{activePackage ? "Manage / Upgrade Plan" : "Explore 3 Plans"}</span>
+            <span>{activePackage ? "Manage / Upgrade Plan" : "Explore 4 Plans"}</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

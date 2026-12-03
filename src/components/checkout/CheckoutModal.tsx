@@ -212,11 +212,12 @@ export function CheckoutModal() {
                   </div>
                   <div className="text-right shrink-0">
                     <span className="text-lg font-extrabold text-[#172033]">
-                      {checkoutMembership.price.toLocaleString("en-US")} TK
+                      {checkoutMembership.price.toLocaleString("en-IN")} TK
+                      {checkoutMembership.priceNote ? ` ${checkoutMembership.priceNote}` : ""}
                     </span>
                     {checkoutMembership.originalPrice && (
                       <span className="block text-xs line-through text-slate-400">
-                        {checkoutMembership.originalPrice.toLocaleString("en-US")} TK
+                        {checkoutMembership.originalPrice.toLocaleString("en-IN")} TK
                       </span>
                     )}
                   </div>
@@ -344,7 +345,7 @@ export function CheckoutModal() {
                 <span>{isMembership ? "Membership Package Price:" : "Course Price:"}</span>
                 <span>
                   {isMembership
-                    ? `${originalPrice.toLocaleString("en-US")} TK`
+                    ? `${originalPrice.toLocaleString("en-IN")} TK${checkoutMembership?.priceNote ? ` ${checkoutMembership.priceNote}` : ""}`
                     : `$${originalPrice}`}
                 </span>
               </div>
@@ -352,14 +353,16 @@ export function CheckoutModal() {
                 <div className="flex justify-between text-[#16A36A] font-medium">
                   <span>Coupon Discount:</span>
                   <span>
-                    -{isMembership ? `${discountAmount.toLocaleString("en-US")} TK` : `$${discountAmount}`}
+                    -{isMembership ? `${discountAmount.toLocaleString("en-IN")} TK` : `$${discountAmount}`}
                   </span>
                 </div>
               )}
               <div className="flex justify-between text-sm font-bold text-[#172033] pt-2 border-t border-slate-100">
                 <span>Total Amount Due:</span>
                 <span className="text-base text-[#2457D6]">
-                  {isMembership ? `${finalPrice.toLocaleString("en-US")} TK` : `$${finalPrice}`}
+                  {isMembership
+                    ? `${finalPrice.toLocaleString("en-IN")} TK${checkoutMembership?.priceNote ? ` ${checkoutMembership.priceNote}` : ""}`
+                    : `$${finalPrice}`}
                 </span>
               </div>
             </div>
@@ -402,7 +405,7 @@ export function CheckoutModal() {
                 <>
                   <ShieldCheck className="w-4 h-4" />{" "}
                   {isMembership
-                    ? `Activate ${checkoutMembership!.name} & Unlock Courses (${finalPrice.toLocaleString("en-US")} TK)`
+                    ? `Activate ${checkoutMembership!.name} & Unlock Courses (${finalPrice.toLocaleString("en-IN")} TK${checkoutMembership?.priceNote ? ` ${checkoutMembership.priceNote}` : ""})`
                     : `Confirm Enrollment ($${finalPrice})`}
                 </>
               )}
