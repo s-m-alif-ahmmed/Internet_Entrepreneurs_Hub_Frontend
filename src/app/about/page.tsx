@@ -21,7 +21,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "About Us | Internet Entrepreneurs Hub",
   description:
-    "Learn about Internet Entrepreneurs Hub (IEH), our vision, core values, leadership team, and dual divisions: Business Consultancy and IEH Academy.",
+    "Internet Entrepreneurs Hub (IEH) is a technology-driven business development and digital education company helping people turn knowledge into Cashflow.",
 };
 
 export default function AboutPage() {
@@ -48,14 +48,24 @@ export default function AboutPage() {
         {/* COMPANY INTRODUCTION & DIVISIONS */}
         <section className="py-20 bg-white">
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-            <div className="prose max-w-none text-slate-700 space-y-4 text-base leading-relaxed">
+            <div className="prose max-w-none text-slate-700 space-y-5 text-base leading-relaxed">
               <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-[#172033] tracking-tight">
                 Who We Are
               </h2>
               <p>
-                <strong>Internet Entrepreneurs Hub (IEH)</strong> is a corporate business consulting and digital education firm created to serve ambitious entrepreneurs, growing startups, and established enterprises. We recognize that the speed of the digital economy requires both strategic foresight and tactical execution.
+                <strong>Internet Entrepreneurs Hub (IEH)</strong> is a technology-driven business development and digital education company dedicated to empowering aspiring and existing entrepreneurs in the digital economy.
               </p>
               <p>
+                We help individuals turn their knowledge, skills, and ideas into profitable internet-based businesses. Whether someone wants to become a digital entrepreneur, build an expert-led knowledge business, or launch an online business from scratch, we provide the guidance, strategies, and systems they need to get started.
+              </p>
+              <p>
+                We also work with existing businesses to strengthen their digital presence, improve their marketing strategies, attract more customers, and scale their operations through technology and digital solutions.
+              </p>
+              <div className="p-5 sm:p-6 rounded-2xl bg-blue-50/70 border-l-4 border-[#2457D6] text-[#132238] font-heading font-bold text-base sm:text-lg">
+                At IEH, we don&apos;t just teach digital skills — we help people turn knowledge into{" "}
+                <span className="text-[#2457D6]">Cashflow</span>
+              </div>
+              <p className="pt-2 text-slate-600">
                 To provide holistic support to our community, IEH operates under two specialized divisions:
               </p>
             </div>
@@ -93,7 +103,7 @@ export default function AboutPage() {
               </div>
               <h3 className="font-heading font-extrabold text-xl text-[#172033]">Our Vision</h3>
               <p className="text-sm text-[#64748B] leading-relaxed">
-                To become the definitive international benchmark where business knowledge, ethical consulting, and practical entrepreneurial skills converge, enabling anyone with ambition to build sustainable, high-impact enterprises.
+                To become Bangladeshi leading Community For Digital Coach. Empowering individuals and businesses to build, grow, and scale successful ventures in the digital economy.
               </p>
             </div>
 

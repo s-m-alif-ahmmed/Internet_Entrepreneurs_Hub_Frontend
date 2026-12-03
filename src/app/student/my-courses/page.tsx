@@ -77,9 +77,9 @@ export default function StudentMyCoursesPage() {
               <p className="text-xs text-[#64748B] mt-1">
                 {activePackage
                   ? activePackage.tierOrder === 3
-                    ? "You have full Diamond All-Access to every course in IEH Academy."
+                    ? "You have full Platinum All-Access to every course in IEH Academy."
                     : "Upgrade your membership plan anytime to immediately unlock the remaining locked courses below."
-                  : "Purchase one of our 3 membership plans (Bronze, Silver, or Diamond) to automatically unlock curated Academy courses in your dashboard."}
+                  : "Purchase one of our 3 membership plans (Bronze, Silver, or Platinum) to automatically unlock curated Academy courses in your dashboard."}
               </p>
             </div>
           </div>

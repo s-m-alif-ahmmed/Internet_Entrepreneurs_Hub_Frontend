@@ -34,7 +34,7 @@ The Internet Entrepreneurs Hub (IEH) business consultancy and online learning pl
 - [x] **Route 16 (`/cookie-policy`):** Granular cookie disclosure and consent management guide.
 - [x] **Blog Listing (`/blogs`):** Editorial blog directory with featured article spotlight, live search, category filters, sorting, and newsletter signup.
 - [x] **Blog Details (`/blogs/[slug]`):** Dynamic article reader with breadcrumbs, key takeaways, sticky Table of Contents, bookmark/share controls, author bio, interactive comments, and related articles.
-- [x] **Membership Packages (`/membership`):** 3 tiered membership plans (`Bronze` 999 TK, `Silver` 4,999 TK Most Popular, `Diamond` 99,999 TK) with comparison matrix, promo-enabled checkout, and automatic course unlocking inside the Student Dashboard (`/student/dashboard`, `/student/my-courses`, `/student/course/[id]`).
+- [x] **Membership Packages (`/membership`):** 3 tiered membership plans (`Bronze` 997 TK, `Silver` 4,997 TK Most Popular with 7-module Silver Course breakdown, `Platinum` 24,997 TK) with comparison matrix, promo-enabled checkout, and automatic course unlocking inside the Student Dashboard (`/student/dashboard`, `/student/my-courses`, `/student/course/[id]`).
 
 ### Authentication & Account Access (Routes 17–21) — 100% Complete
 

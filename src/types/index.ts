@@ -292,5 +292,9 @@ export interface MembershipPackage {
   popular?: boolean;
   bestValue?: boolean;
   unlockedCourseIds: string[];
+  courseModuleDetails?: {
+    title: string;
+    items: string[];
+  };
   features: string[];
 }
